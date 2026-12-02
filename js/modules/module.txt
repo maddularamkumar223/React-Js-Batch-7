@@ -1,0 +1,15 @@
+Modules
+
+    It is used to transfer the data from one file to another file.
+        
+        1. Export
+            1. Named export: N number of named export will accept
+            2. default export: Only one default export will accept
+        
+        2. Import
+            1. Named export Import
+                syntax: import {variable,function, array, obj,...} from "file path with extension"
+
+            2. Default Export Import
+
+                syntax: import name_data from "file path with extension" 

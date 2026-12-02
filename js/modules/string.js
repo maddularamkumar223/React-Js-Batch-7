@@ -1,0 +1,5 @@
+export let chocolate = "Galaxy"
+let chocolate1 = "Dairy Milk"
+let chocolate2 = "Melody"
+export let chocolate3 = "Kitkat"
+export let chocolate4 = "Munch"

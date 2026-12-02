@@ -1,0 +1,357 @@
+React Js
+
+	Total duration: 45+ classes
+
+	1. JS Revision
+	2. Intro of React JS
+	3. JSX
+	4. Components
+	5. Props
+	6. Hooks
+	7. useState Hook
+	8. Conditional Rendering
+	9. Apply Css In React JS
+	10. useRef
+	11. Form Handing - Project
+	12. Component life cycle methods
+	13. useEffect
+	14. routing - Project
+
+	15. Redux tool kit - Project 
+React Js
+	
+	It is a JS library and used to create the UI.
+	It is used to build the single page application
+
+	Library:
+		React JS
+		GSAP
+	
+	Framework
+		Nest JS
+		Angular JS
+
+
+	1. Basic HTML
+	2. Basic CSS
+	3. JS
+		1. Basic JS - Variables, Conditions, Loops
+		2. Functions - Arrow Function, HOF, Callback
+		3. Array - map, filter, reduce,...
+		4. Object
+		5. ES6 features - let, const, spread and rest, destructuring, modules.
+		6. Async functions - Fetch
+		7. Dom Basics 
+
+	Variables
+
+		It is used to store the data.
+
+		syntax: variable declaration identifier = value;
+
+
+			var a = 10;
+			let b = 20;
+			const c = 30;
+
+	
+
+	Declaration and Initialization
+			var a = 10;
+			let b = 20;
+			const c = 30;
+
+	Declaration
+
+		var a - T
+		let b - T
+		const c -F
+
+	Initialization
+		
+		a = 30; - T
+		b = 40; - T
+		c = 50; - F
+
+	Redelcaration
+
+		var a; - T
+		let b; - F
+		const c- F
+
+	ReInitialization
+		a = 60; -T
+		b = 80; -T
+		c = 100;-F
+		
+
+		
+			var		let		const
+
+	D&I		T		T		T		
+	
+	D		T		T		F
+	
+	I		T		T		F
+
+	RD		T		F		F
+
+	RI		T		T		F
+
+	
+
+	Arrow Function		
+
+		It is a syntactic sugar.
+
+		syntax: ([parameters]) => {//code}
+
+		Ex: let demo = () => {
+				clg("I am a demo function")
+			}
+			demo()
+
+		Case1: - If we have only one line execution no need to use the curly brackets.
+
+			syntax: () => //code;
+			let arrow1 = () => clg("I am a arrow 1 function")
+
+		Case2: - If you don't have parameters then no need to use parenthesis.
+			
+			syntax: _/$ => //code
+
+			let arrow2 = _ => clg("I am a arrow2 function")
+			let arrow2 = $ => clg("I am a arrow2 function")
+
+		Case3: If you have only one parameter no need to use the parenthesis
+
+			let displayUserName = userName => clg(userName)
+
+		Return Statements
+
+			1. Implicit Return
+
+				let add = (a,b) => a+b
+
+			2. Explicit Return
+			
+				let sub = (a,b) =>{
+					return a-b
+				}
+
+
+Objects{k:v}
+
+	It is a real world entity we are storing the data in the format of key and value pair.
+
+	syntax: 
+
+		variable declaration identifier = {
+						    k:v,
+						    k:v,
+						    k:v,
+						    k:v,
+						    k: funcion
+						}
+
+	
+		let productDetails = {
+
+			productName: "Laptop",
+			productPrice: 50000,
+			productColor: "pink,
+			productRate: 5
+		}
+
+
+	Access the properties of the object
+
+		1. Dot Notation(.)
+				
+			syntax: obj_name.key
+			
+		2. Box Notation(["key"])		
+
+			syntax: obj_name["key"]
+
+
+		clg(productDetails.productPrice)
+		clg(prodtDetails["productRate"])
+			
+		for(let i in productDetails){
+				clg(productDetails[i])
+			}
+
+Arrays([])
+
+		It is used to store the multiple elements in a single variable.
+
+		syntax: variable declaration = [value1,value1,value2,...]
+
+
+		let arr = [1,2,3,4,5,6]
+
+		1. Square the element and store in an array
+
+			o/p: [1,4,9,16,25,36]
+			
+			let squaredarray = []
+
+			for(let i=0; i<arr.length;i++){
+				squareArray.push(arr[i]**2)
+				
+			}
+		
+		1. map(function)
+			It is used to iterate over an array and return type is an array.
+
+			syntax:- arr_name.map((initial_value,[index],[array]) => {//code})
+
+
+				arr.map((num,index,array) => {
+					clg(num,index,array)
+				})
+
+
+		2. Filter(function)
+
+			It is used to filter the data based on the condition.
+			It will return an array that contains the filtered data.
+
+			syntax: arr_name.filter((initial_value, index,array) => {condition})
+
+
+		3. Find(function)
+			
+			It is used to find the data based on the condition.
+			It will return the data..
+			
+			syntax: arr_name.find((initial_value) => condition)
+
+		
+		4. Reduce(function)
+
+			It is used to perform an operation and get a single value.
+
+			syntax: arr_name.reduce((accumulater,initial_value)=> {//code},defaultvalue)
+
+
+
+
+Promises
+
+	It is used to convert synchronous JS to asynchronous JS.
+	It is used to handle the API calls.
+	
+	In a Promise, we have three stages.
+		
+		1. Pending
+		2. Fulfilled
+		3. Rejected
+
+
+Spread and Rest Operator(...)
+
+	If we are using the "..." in LHS it is a rest operator. It will return an array with remaining values.
+
+	If we are using the "..." in the RHS it is a spread operator.
+
+
+	let deatils = (username,email,...rest) =>{
+			clg(username) // ram
+			clg(email) // ram@gmail.com
+			clg(rest) // [1234567890,"HYD"]
+			}
+
+		details("ram","ram@gmail.com",1234567890,"HYD")
+
+
+
+	Spread operator
+
+
+		let arr = [1,2,3,4,5]
+		let arr1  = [6,7,8,9,0]
+
+		o/p = [1,2,3,4,5,6,7,8,9,0]
+
+		let combinedArray = []
+		let pushValues = (data) =>{
+			for(let i = 0; i<data.length;i++){
+				conbinedArray.push(data[i])
+			}
+		}
+
+		pushValues(arr)
+		pushValues(arr1)
+
+		let arr3 = arr.concat(arr1)
+
+		let arr4 = [...arr,...arr1]
+
+		Ex2:- String to array
+
+
+			let str = "I am a srting"
+	
+				str.split("")
+				
+		let strConvert = [...str]
+
+		
+
+
+	Destructring
+
+		Extract each value from the array or object.
+
+		1. Array Destructuring
+
+			let shifting = ["clothes","footwear","books","laptop","snacks","soap",["chargers,"Medical"]]
+
+			
+			clg(shifting[5])
+
+
+			let [a,b,c,d,e,f] = shifting;
+			
+			let [colthes,,,,snacks,soap] = shifting
+	
+			let [,,,,,,[charger]] = shifting
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+.
+
+
+
