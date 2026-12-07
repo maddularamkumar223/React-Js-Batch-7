@@ -1,0 +1,51 @@
+Hooks
+	These are used to use the features of the class based component in the function based component.
+
+	Hooks are always start with "use".
+
+	We need to import from React.
+
+	Always keep the hooks in the components only.
+
+	Always Call the hooks in the top level.
+	
+	1. useState(value)
+	2. useRef()
+	3. useContext()
+	4. useEffect()
+	5. useNagation()
+	6. useMemo()
+	7. useCallBack()
+	8. useSelector()
+	9. useDispatch()
+	10. useParams()
+
+	1. useState(value)
+
+		It is used to use the state in the function based component.
+		The return type of the useState is the array.
+		useState is present in the React library.
+
+
+		syntax: variable delaration [inititalValue,function] = useState(null/object)
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
