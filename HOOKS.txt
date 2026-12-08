@@ -1,0 +1,41 @@
+HOOKS
+
+	Hooks are used to provide access to the React JS features in the function-based component.
+
+	Hooks always start with the "use" keyword.
+	Hooks we need to use at the top level.
+
+	1. useState()
+	2. useRef()
+	3. useContext()
+	4. useMemo()
+	5. useDispatch()
+	6. useSelector()
+	7. useEffect()
+	8. useCallback()
+	9. useParms()
+	10. useLocation()
+	
+	1. useState()
+		It is used to store the data in the function-based components.
+		It will store null or object.
+		It will return a array.
+
+	syntax: variable declaration [state,func] = useState(initialValue)
+
+
+	Note:The UI will be re-rendered if the state or props value changes. 
+	
+
+
+
+
+
+
+
+
+
+
+
+
+	
