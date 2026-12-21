@@ -4,8 +4,11 @@
 import { createRoot } from "react-dom/client";
 import App from "./App";
 import MessageProvider from "./context/MessageContext";
+import ThemeProvider from "./context/ThemeProvider";
 createRoot(document.getElementById("root")).render(
-  <MessageProvider>
-    <App />
-  </MessageProvider>,
+  <ThemeProvider>
+    <MessageProvider>
+      <App />
+    </MessageProvider>
+  </ThemeProvider>,
 );
