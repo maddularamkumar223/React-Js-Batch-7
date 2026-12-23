@@ -1,0 +1,6 @@
+useEffect(function,dependencies)
+
+It is a hook used to handle the timers. api calls, etc...
+Always import the useEffect hook at top level
+This hooks provide the feature where i an use the life cycle methods in the function based component.
+It is used to avoid the dependencies. 
