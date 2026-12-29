@@ -7,6 +7,7 @@ import ContactPage from "../pages/ContactPage";
 import Men from "./../pages/products/Men";
 import Women from "./../pages/products/Women";
 import Kids from "./../pages/products/Kids";
+import SingleProduct from "../component/SingleProduct";
 
 const RouterData = createBrowserRouter([
   {
@@ -42,6 +43,10 @@ const RouterData = createBrowserRouter([
             path: "/products/kids",
           },
         ],
+      },
+      {
+        element: <SingleProduct />,
+        path: "/singleProduct/:id",
       },
     ],
   },
