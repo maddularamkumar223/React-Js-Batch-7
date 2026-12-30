@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "product_name": "Mobile",
+      "product_price": "50000",
+      "product_rating": "5",
+      "id": "N0P4iGdGPmE"
+    },
+    {
+      "product_name": "Shirt",
+      "product_price": "2000",
+      "product_rating": "4.5",
+      "id": "ARd6AGVE258"
+    },
+    {
+      "product_name": "Jeans",
+      "product_price": "5000",
+      "product_rating": "5",
+      "id": "PQKigxlz1Iw"
+    },
+    {
+      "product_name": "Jacket",
+      "product_price": "1500",
+      "product_rating": "4.5",
+      "id": "gaPy5RGabB0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
