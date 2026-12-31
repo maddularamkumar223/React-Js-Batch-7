@@ -25,7 +25,6 @@ const ProductProvider = ({ children }) => {
         message: "Product Added Successfully",
       });
     } catch (error) {
-      console.log(error.message);
       setDetails({ ...details, message: error.message });
     }
   };
@@ -33,9 +32,39 @@ const ProductProvider = ({ children }) => {
   let handleStatusAndMessage = () => {
     setDetails({ ...details, status: null, message: null });
   };
+
+  let fetchProducts = async () => {
+    try {
+      let response = await fetch(`${Base_URl}/products`);
+      let responseData = await response.json();
+      setDetails({ ...details, products: responseData });
+    } catch (error) {
+      setDetails({ ...details, message: error.message });
+    }
+  };
+
+  let deleteProduct = async (id) => {
+    try {
+      let response = await fetch(`${Base_URl}/products/${id}`, {
+        method: "DELETE",
+      });
+      console.log(response)
+      setDetails({...details,status:response.status})
+    } catch (error) {
+      setDetails({ ...details, message: error.message });
+    }
+  };
   return (
     <productContext.Provider
-      value={{ addProduct, products, message, status, handleStatusAndMessage }}
+      value={{
+        addProduct,
+        products,
+        message,
+        status,
+        handleStatusAndMessage,
+        fetchProducts,
+        deleteProduct
+      }}
     >
       {children}
     </productContext.Provider>

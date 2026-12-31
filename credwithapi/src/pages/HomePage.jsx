@@ -1,5 +1,43 @@
+import { useContext, useEffect } from "react";
+import { productContext } from "../Uitilies";
+
 const HomePage = () => {
-  return <div>HomePage</div>;
+  let { fetchProducts, products, deleteProduct, status,handleStatusAndMessage } =
+    useContext(productContext);
+  useEffect(() => {
+    fetchProducts();
+  }, []);
+
+  useEffect(() => {
+    if (status === 200) {
+      fetchProducts();
+      handleStatusAndMessage();
+    }
+  }, [status]);
+  products===null && <h1>Loading...</h1>;
+  return (
+    <div>
+      {products?.map((product) => {
+        return (
+          <article>
+            <h2>Product Name: {product.product_name}</h2>
+            <p>Product Price: {product.product_price}</p>
+            <p>Product Rating: {product.product_rating}</p>
+            <div>
+              <button>Edit</button>
+              <button
+                onClick={() => {
+                  deleteProduct(product.id);
+                }}
+              >
+                Delete
+              </button>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  );
 };
 
 export default HomePage;
