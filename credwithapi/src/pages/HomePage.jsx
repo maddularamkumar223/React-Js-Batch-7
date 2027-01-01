@@ -1,5 +1,6 @@
 import { useContext, useEffect } from "react";
 import { productContext } from "../Uitilies";
+import { Link } from "react-router-dom";
 
 const HomePage = () => {
   let { fetchProducts, products, deleteProduct, status,handleStatusAndMessage } =
@@ -24,7 +25,7 @@ const HomePage = () => {
             <p>Product Price: {product.product_price}</p>
             <p>Product Rating: {product.product_rating}</p>
             <div>
-              <button>Edit</button>
+              <Link to="/addProduct" state={product}>Edit</Link>
               <button
                 onClick={() => {
                   deleteProduct(product.id);

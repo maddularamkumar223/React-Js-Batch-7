@@ -48,8 +48,28 @@ const ProductProvider = ({ children }) => {
       let response = await fetch(`${Base_URl}/products/${id}`, {
         method: "DELETE",
       });
-      console.log(response)
-      setDetails({...details,status:response.status})
+      console.log(response);
+      setDetails({ ...details, status: response.status });
+    } catch (error) {
+      setDetails({ ...details, message: error.message });
+    }
+  };
+
+  let editProduct = async (productData,id) => {
+    try {
+      let response = await fetch(`${Base_URl}/products/${id}`, {
+        method: "PUT",
+        headers: {
+          "content-type": "application/json",
+        },
+        body: JSON.stringify(productData),
+      });
+      console.log(response);
+      setDetails({
+        ...details,
+        status: response.status,
+        message: "Product Edited Successfully",
+      });
     } catch (error) {
       setDetails({ ...details, message: error.message });
     }
@@ -63,7 +83,8 @@ const ProductProvider = ({ children }) => {
         status,
         handleStatusAndMessage,
         fetchProducts,
-        deleteProduct
+        deleteProduct,
+        editProduct
       }}
     >
       {children}

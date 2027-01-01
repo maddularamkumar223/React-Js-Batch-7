@@ -2,8 +2,11 @@ import { useContext, useEffect, useState } from "react";
 import InputField from "../components/InputField";
 import Button from "./../components/Button";
 import { productContext } from "../Uitilies";
+import { useLocation } from "react-router-dom";
 
 const AddProduct = () => {
+  let { state } = useLocation();
+  console.log(state);
   let [productDetails, setProductDetails] = useState({
     product_name: "",
     product_price: "",
@@ -11,7 +14,7 @@ const AddProduct = () => {
   });
   let { product_name, product_rating, product_price } = productDetails;
 
-  let { addProduct, message, status, handleStatusAndMessage } =
+  let { addProduct, message, status, handleStatusAndMessage, editProduct } =
     useContext(productContext);
 
   let handleChange = (e) => {
@@ -22,20 +25,33 @@ const AddProduct = () => {
   let handleSubmit = (e) => {
     e.preventDefault();
     console.log(productDetails);
-    addProduct(productDetails);
+    if (state) {
+      editProduct(productDetails, state.id);
+    } else {
+      addProduct(productDetails);
+    }
     setProductDetails({
       product_name: "",
       product_price: "",
       product_rating: "",
     });
   };
-
   useEffect(() => {
-    if (status === 201) {
+    if (status === 201 || status === 200) {
       alert(message);
       handleStatusAndMessage();
     }
   }, [status]);
+
+  useEffect(() => {
+    if (state) {
+      setProductDetails({
+        product_name: state.product_name,
+        product_price: state.product_price,
+        product_rating: state.product_rating,
+      });
+    }
+  }, [state]);
   let formData = [
     {
       name: "product_name",

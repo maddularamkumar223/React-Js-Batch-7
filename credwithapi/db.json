@@ -1,4 +1,17 @@
 {
-  "products": [],
+  "products": [
+    {
+      "product_name": "Black shirt",
+      "product_price": "1500",
+      "product_rating": "5",
+      "id": "K39X9wPDDNQ"
+    },
+    {
+      "product_name": "Mobile",
+      "product_price": "50000",
+      "product_rating": "5",
+      "id": "ITtvHykxj8Y"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
